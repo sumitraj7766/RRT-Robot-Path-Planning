@@ -57,7 +57,7 @@ RRT-Robot-Path-Planning/
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RRT-Robot-Path-Planning.git
+git clone https://github.com/sumitraj7766/RRT-Robot-Path-Planning.git
 ```
 
 2. Open the notebook in Google Colab.
